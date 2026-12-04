@@ -1,4 +1,5 @@
-import { FormEvent, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import type { FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { BriefcaseBusiness, Building2, CheckSquare, Plus, Search, Users } from "lucide-react";
 import { apiGet, apiPatch, apiPost } from "@/lib/api";
@@ -7,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { PageHeader, Surface } from "@/components/rohly/Primitives";
 
 type Stage = { id: string; name: string; position: number; kind: "open" | "won" | "lost" };
-type CRMRecord = { id: string; name?: string; title?: string; email?: string; company_name?: string; stage_id?: string; stage_name?: string; value?: number; status?: string; due_at?: string };
+type CRMRecord = { id: string; name?: string; title?: string; email?: string; company_name?: string; stage_id?: string; stage_name?: string; value?: number; status?: string; due_at?: string; description?: string };
 
 const tabs = [
   { id: "deals", label: "Pipeline", icon: BriefcaseBusiness },
