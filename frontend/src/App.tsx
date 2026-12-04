@@ -16,6 +16,7 @@ import TemplateBuilder from "@/pages/rohly/TemplateBuilder";
 import TemplateBuilderSafe from "@/pages/rohly/TemplateBuilderSafe";
 import Billing from "@/pages/rohly/Billing";
 import CampaignEditor from "@/pages/rohly/CampaignEditor";
+import CRM from "@/pages/rohly/CRM";
 
 export default function App() {
   return (
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="/campaigns/:campaignId" element={<CampaignDetail />} />
         <Route path="/campaigns/:campaignId/edit" element={<CampaignEditor />} />
         <Route path="/leads" element={<Leads />} />
+        <Route path="/crm" element={<CRM />} />
         <Route path="/inbox" element={<UnifiedInbox />} />
         <Route path="/inboxes" element={<Inboxes />} />
         <Route path="/warm-up" element={<Navigate to="/inboxes#inbox-health" replace />} />
