@@ -69,7 +69,7 @@ export default function CRM() {
         </button>
       )}
     </div>
-    <Surface>
+    <Surface testId="crm-workspace">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 p-4">
         <div className="flex flex-wrap gap-1">
           {tabs.map((item) => <Button key={item.id} variant={tab === item.id ? "default" : "ghost"} size="sm" onClick={() => setTab(item.id)} className="gap-2"><item.icon size={14} />{item.label}</Button>)}
